@@ -1,0 +1,86 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Segoe UI, Arial, sans-serif; background: #f3f4f6; color: #1f2937; }
+nav { background: #1e3a8a; padding: 14px 24px; display: flex; gap: 20px; align-items: center; }
+nav a { color: #fff; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav .brand { color: #fff; font-weight: bold; font-size: 18px; margin-right: 20px; }
+nav .logout { margin-left: auto; }
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.1); margin-bottom: 16px; }
+.stat { text-align: center; }
+.stat h3 { font-size: 36px; margin: 0; color: #1e3a8a; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; margin-bottom: 16px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+th { background: #e0e7ff; }
+
+input, select { padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; width: 100%; margin-bottom: 10px; }
+button, .btn { background: #1e3a8a; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; }
+button.danger { background: #dc2626; }
+.small { padding: 5px 10px; font-size: 13px; }
+
+.toolbar { display: flex; gap: 10px; justify-content: space-between; margin-bottom: 16px; }
+.toolbar form { display: flex; gap: 8px; }
+.toolbar input { margin: 0; }
+.inline-form { display: flex; gap: 10px; align-items: center; }
+.inline-form input { margin: 0; }
+.actions { display: flex; gap: 6px; }
+.actions form { margin: 0; }
+.form { max-width: 480px; }
+.success { background: #dcfce7; padding: 10px; border-radius: 6px; }
+.error { color: #dc2626; }
+
+.login-page { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.login-box { width: 340px; }
+
+nav { flex-wrap: wrap; gap: 14px; }
+.card.wide { max-width: 100%; }
+.badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; color: #fff; }
+.badge.paid { background: #16a34a; }
+.badge.partial { background: #d97706; }
+.badge.unpaid { background: #dc2626; }
+.tt-wrap { overflow-x: auto; }
+.tt th, .tt td { padding: 6px; min-width: 120px; vertical-align: top; }
+.tt input, .tt select { font-size: 12px; padding: 4px; margin-bottom: 4px; }
+.notice { background: #fff; border-left: 5px solid #1e3a8a; padding: 14px 18px; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.notice h3 { margin: 0 0 6px; }
+.notice small { color: #6b7280; }
+.pay-form { display: flex; gap: 6px; margin: 0; }
+.pay-form input { width: 90px; margin: 0; padding: 5px; }
+textarea { width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 10px; font-family: inherit; }.layout { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: 220px;
+  background: #1e3a8a;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+.sidebar .brand { color: #fff; font-weight: bold; font-size: 20px; padding: 0 24px 20px; }
+.sidebar a {
+  color: #dbeafe;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-left: 4px solid transparent;
+}
+.sidebar a:hover { background: #1e40af; color: #fff; }
+.sidebar a.active { background: #1e40af; color: #fff; border-left-color: #fbbf24; font-weight: 600; }
+.sidebar a.logout { margin-top: auto; background: #b91c1c; color: #fff; text-align: center; border-left: 0; }
+.sidebar a.logout:hover { background: #991b1b; }
+
+.layout .container { flex: 1; max-width: none; margin: 0; padding: 24px; min-width: 0; }
+
+@media (max-width: 768px) {
+  .layout { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: static; flex-direction: row; flex-wrap: wrap; padding: 10px; }
+  .sidebar .brand { width: 100%; padding: 4px 12px 10px; }
+  .sidebar a { padding: 8px 12px; border-left: 0; }
+  .sidebar a.logout { margin-top: 0; margin-left: auto; }
+}
